@@ -276,7 +276,7 @@ function openDetail(spot, opener) {
     badge.append(create("i", "category-dot"), categories[key].label);
     return badge;
   }));
-  elements["external-map"].href = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(spot.coordinates.join(","))}`;
+  elements["spot-guide"].href = spot.guideUrl;
   updateDetailFavorite();
   elements["spot-detail"].showModal();
   elements["spot-detail"].scrollTop = 0;
@@ -358,7 +358,7 @@ async function getJson(path) {
 
 async function initialize() {
   const [spotData, basemap] = await Promise.allSettled([
-    getJson("./data/spots.json"),
+    getJson("./data/spots.json?v=2"),
     getJson("./data/africa.geojson"),
   ]);
   spotDataError = spotData.status === "rejected";

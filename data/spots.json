@@ -1,6 +1,7 @@
 [
   {
     "id": "masai-mara",
+    "guideUrl": "https://magicalkenya.com/experience/maasai-mara/",
     "name": "マサイマラ国立保護区",
     "english": "Maasai Mara National Reserve",
     "countries": ["ケニア"],
@@ -11,6 +12,7 @@
   },
   {
     "id": "mara-north",
+    "guideUrl": "https://maranorth.org/",
     "name": "マラ・ノース保全区",
     "english": "Mara North Conservancy",
     "countries": ["ケニア"],
@@ -21,6 +23,7 @@
   },
   {
     "id": "naboisho",
+    "guideUrl": "https://sarunibasecamp.com/mara-naboisho-conservancy/",
     "name": "ナボイショ保全区",
     "english": "Mara Naboisho Conservancy",
     "countries": ["ケニア"],
@@ -31,6 +34,7 @@
   },
   {
     "id": "loisaba",
+    "guideUrl": "https://www.elewanacollection.com/loisaba-star-beds/at-a-glance",
     "name": "ロイサバ",
     "english": "Loisaba Conservancy / Loisaba Star Beds",
     "countries": ["ケニア"],
@@ -41,6 +45,7 @@
   },
   {
     "id": "amboseli",
+    "guideUrl": "https://kws.go.ke/park/amboseli-national-park/",
     "name": "アンボセリ国立公園",
     "english": "Amboseli National Park",
     "countries": ["ケニア"],
@@ -51,6 +56,7 @@
   },
   {
     "id": "serengeti",
+    "guideUrl": "https://en.wikipedia.org/wiki/Serengeti_National_Park",
     "name": "セレンゲティ国立公園",
     "english": "Serengeti National Park",
     "countries": ["タンザニア"],
@@ -62,6 +68,7 @@
   },
   {
     "id": "ngorongoro",
+    "guideUrl": "https://ja.wikipedia.org/wiki/ンゴロンゴロ保全地域",
     "name": "ンゴロンゴロ自然保護区",
     "english": "Ngorongoro Conservation Area",
     "countries": ["タンザニア"],
@@ -72,6 +79,7 @@
   },
   {
     "id": "lake-natron",
+    "guideUrl": "https://en.wikipedia.org/wiki/Lake_Natron",
     "name": "ナトロン湖",
     "english": "Lake Natron",
     "countries": ["タンザニア"],
@@ -82,6 +90,7 @@
   },
   {
     "id": "kilimanjaro",
+    "guideUrl": "https://ja.wikipedia.org/wiki/キリマンジャロ",
     "name": "キリマンジャロ",
     "english": "Mount Kilimanjaro",
     "countries": ["タンザニア"],
@@ -92,6 +101,7 @@
   },
   {
     "id": "zanzibar",
+    "guideUrl": "https://tanzaniaparks.co.tz/ja/destination/zanzibar-island-tours-and-holidays/",
     "name": "ザンジバル島",
     "english": "Zanzibar / Unguja",
     "countries": ["タンザニア"],
@@ -102,6 +112,7 @@
   },
   {
     "id": "bwindi",
+    "guideUrl": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park",
     "name": "ブウィンディ原生国立公園",
     "english": "Bwindi Impenetrable National Park",
     "countries": ["ウガンダ"],
@@ -112,6 +123,7 @@
   },
   {
     "id": "chobe",
+    "guideUrl": "https://botswanatourism.co.bw/index.php/explore/chobe-national-park",
     "name": "チョベ国立公園",
     "english": "Chobe National Park",
     "countries": ["ボツワナ"],
@@ -122,6 +134,7 @@
   },
   {
     "id": "okavango",
+    "guideUrl": "https://botswanatourism.co.bw/explore/okavango-delta",
     "name": "オカバンゴ・デルタ",
     "english": "Okavango Delta",
     "countries": ["ボツワナ"],
@@ -132,6 +145,7 @@
   },
   {
     "id": "makgadikgadi",
+    "guideUrl": "https://botswanatourism.co.bw/explore/makgadikgadi-and-nxai-pans",
     "name": "マカディカディ塩湖",
     "english": "Makgadikgadi Pans",
     "countries": ["ボツワナ"],
@@ -142,6 +156,7 @@
   },
   {
     "id": "etosha",
+    "guideUrl": "https://meft.gov.na/national-parks/etosha-national-park/217",
     "name": "エトーシャ国立公園",
     "english": "Etosha National Park",
     "countries": ["ナミビア"],
@@ -152,6 +167,7 @@
   },
   {
     "id": "swakopmund",
+    "guideUrl": "https://visitnamibiaguide.com/destinations/swakopmund",
     "name": "スワコプムント",
     "english": "Swakopmund",
     "countries": ["ナミビア"],
@@ -162,6 +178,7 @@
   },
   {
     "id": "deadvlei",
+    "guideUrl": "https://namibiaguidedsafaris.com/sossusvlei-deadvlei/",
     "name": "デッドフレイ",
     "english": "Deadvlei / Sossusvlei",
     "countries": ["ナミビア"],
@@ -172,6 +189,7 @@
   },
   {
     "id": "sandwich-harbour",
+    "guideUrl": "https://nfc.na/locations/sandwich-harbour",
     "name": "サンドイッチハーバー",
     "english": "Sandwich Harbour",
     "countries": ["ナミビア"],
@@ -182,6 +200,7 @@
   },
   {
     "id": "victoria-falls",
+    "guideUrl": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
     "name": "ヴィクトリアの滝",
     "english": "Victoria Falls / Mosi-oa-Tunya",
     "countries": ["ザンビア", "ジンバブエ"],
@@ -192,6 +211,7 @@
   },
   {
     "id": "south-luangwa",
+    "guideUrl": "https://www.zambiatourism.com/destinations/national-parks/south-luangwa-national-park/",
     "name": "サウスルアングワ国立公園",
     "english": "South Luangwa National Park",
     "countries": ["ザンビア"],
@@ -202,6 +222,7 @@
   },
   {
     "id": "sabi-sand",
+    "guideUrl": "https://sabisand.co.za/",
     "name": "サビサンド自然保護区",
     "english": "Sabi Sand Nature Reserve",
     "countries": ["南アフリカ"],
@@ -212,6 +233,7 @@
   },
   {
     "id": "kruger",
+    "guideUrl": "https://ja.wikipedia.org/wiki/クルーガー国立公園",
     "name": "クルーガー国立公園",
     "english": "Kruger National Park",
     "countries": ["南アフリカ"],
@@ -222,6 +244,7 @@
   },
   {
     "id": "table-mountain",
+    "guideUrl": "https://ja.wikipedia.org/wiki/テーブルマウンテン",
     "name": "テーブルマウンテン",
     "english": "Table Mountain / Cape Town",
     "countries": ["南アフリカ"],
@@ -232,6 +255,7 @@
   },
   {
     "id": "boulders-beach",
+    "guideUrl": "https://en.wikipedia.org/wiki/Boulders_Beach",
     "name": "ボルダーズビーチ",
     "english": "Boulders Beach / Cape Town",
     "countries": ["南アフリカ"],
