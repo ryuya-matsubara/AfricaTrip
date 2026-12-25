@@ -358,7 +358,7 @@ async function getJson(path) {
 
 async function initialize() {
   const [spotData, basemap] = await Promise.allSettled([
-    getJson("./data/spots.json?v=2"),
+    getJson("./data/spots.json?v=3"),
     getJson("./data/africa.geojson"),
   ]);
   spotDataError = spotData.status === "rejected";

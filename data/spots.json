@@ -1,7 +1,7 @@
 [
   {
     "id": "masai-mara",
-    "guideUrl": "https://magicalkenya.com/experience/maasai-mara/",
+    "guideUrl": "https://magicalkenya.com/ja/experience/maasai-mara/",
     "name": "マサイマラ国立保護区",
     "english": "Maasai Mara National Reserve",
     "countries": ["ケニア"],
@@ -12,7 +12,7 @@
   },
   {
     "id": "mara-north",
-    "guideUrl": "https://maranorth.org/",
+    "guideUrl": "https://www.veltra.com/jp/africa/kenya/a/204802",
     "name": "マラ・ノース保全区",
     "english": "Mara North Conservancy",
     "countries": ["ケニア"],
@@ -23,7 +23,7 @@
   },
   {
     "id": "naboisho",
-    "guideUrl": "https://sarunibasecamp.com/mara-naboisho-conservancy/",
+    "guideUrl": "https://halosafaris.com/jp/parks/kenya/mara-naboisho-conservancy",
     "name": "ナボイショ保全区",
     "english": "Mara Naboisho Conservancy",
     "countries": ["ケニア"],
@@ -34,7 +34,7 @@
   },
   {
     "id": "loisaba",
-    "guideUrl": "https://www.elewanacollection.com/loisaba-star-beds/at-a-glance",
+    "guideUrl": "https://getnews.jp/archives/240281",
     "name": "ロイサバ",
     "english": "Loisaba Conservancy / Loisaba Star Beds",
     "countries": ["ケニア"],
@@ -45,7 +45,7 @@
   },
   {
     "id": "amboseli",
-    "guideUrl": "https://kws.go.ke/park/amboseli-national-park/",
+    "guideUrl": "https://www.kaze-travel.co.jp/blog/blog-20260130.html",
     "name": "アンボセリ国立公園",
     "english": "Amboseli National Park",
     "countries": ["ケニア"],
@@ -56,7 +56,7 @@
   },
   {
     "id": "serengeti",
-    "guideUrl": "https://en.wikipedia.org/wiki/Serengeti_National_Park",
+    "guideUrl": "https://www.tbs.co.jp/heritage/archive/20220821/",
     "name": "セレンゲティ国立公園",
     "english": "Serengeti National Park",
     "countries": ["タンザニア"],
@@ -79,7 +79,7 @@
   },
   {
     "id": "lake-natron",
-    "guideUrl": "https://en.wikipedia.org/wiki/Lake_Natron",
+    "guideUrl": "https://tokyo.birdlife.org/archives/world/11051",
     "name": "ナトロン湖",
     "english": "Lake Natron",
     "countries": ["タンザニア"],
@@ -112,7 +112,7 @@
   },
   {
     "id": "bwindi",
-    "guideUrl": "https://en.wikipedia.org/wiki/Bwindi_Impenetrable_National_Park",
+    "guideUrl": "https://jbpress.ismedia.jp/articles/-/83873",
     "name": "ブウィンディ原生国立公園",
     "english": "Bwindi Impenetrable National Park",
     "countries": ["ウガンダ"],
@@ -123,7 +123,7 @@
   },
   {
     "id": "chobe",
-    "guideUrl": "https://botswanatourism.co.bw/index.php/explore/chobe-national-park",
+    "guideUrl": "https://chiicomi.com/press/2071405/",
     "name": "チョベ国立公園",
     "english": "Chobe National Park",
     "countries": ["ボツワナ"],
@@ -134,7 +134,7 @@
   },
   {
     "id": "okavango",
-    "guideUrl": "https://botswanatourism.co.bw/explore/okavango-delta",
+    "guideUrl": "https://kakusuzu.com/travel-okavango/",
     "name": "オカバンゴ・デルタ",
     "english": "Okavango Delta",
     "countries": ["ボツワナ"],
@@ -145,7 +145,7 @@
   },
   {
     "id": "makgadikgadi",
-    "guideUrl": "https://botswanatourism.co.bw/explore/makgadikgadi-and-nxai-pans",
+    "guideUrl": "https://yanakiji.com/africa/makgadikgadi-pan/",
     "name": "マカディカディ塩湖",
     "english": "Makgadikgadi Pans",
     "countries": ["ボツワナ"],
@@ -156,7 +156,7 @@
   },
   {
     "id": "etosha",
-    "guideUrl": "https://meft.gov.na/national-parks/etosha-national-park/217",
+    "guideUrl": "https://rurubu.jp/andmore/article/10301",
     "name": "エトーシャ国立公園",
     "english": "Etosha National Park",
     "countries": ["ナミビア"],
@@ -167,7 +167,7 @@
   },
   {
     "id": "swakopmund",
-    "guideUrl": "https://visitnamibiaguide.com/destinations/swakopmund",
+    "guideUrl": "https://junichi-m.com/diary/namibia/",
     "name": "スワコプムント",
     "english": "Swakopmund",
     "countries": ["ナミビア"],
@@ -178,7 +178,7 @@
   },
   {
     "id": "deadvlei",
-    "guideUrl": "https://namibiaguidedsafaris.com/sossusvlei-deadvlei/",
+    "guideUrl": "https://www.travel.co.jp/guide/article/42035/",
     "name": "デッドフレイ",
     "english": "Deadvlei / Sossusvlei",
     "countries": ["ナミビア"],
@@ -189,7 +189,7 @@
   },
   {
     "id": "sandwich-harbour",
-    "guideUrl": "https://nfc.na/locations/sandwich-harbour",
+    "guideUrl": "https://kojimateacher-goestoafrica.com/flamingo-walvisbay-sightseeing-namibia",
     "name": "サンドイッチハーバー",
     "english": "Sandwich Harbour",
     "countries": ["ナミビア"],
@@ -200,7 +200,7 @@
   },
   {
     "id": "victoria-falls",
-    "guideUrl": "https://www.zambiatourism.com/destinations/waterfalls/victoria-falls/",
+    "guideUrl": "https://www.fivestar-club.jp/media/abroad/africa/2357/",
     "name": "ヴィクトリアの滝",
     "english": "Victoria Falls / Mosi-oa-Tunya",
     "countries": ["ザンビア", "ジンバブエ"],
@@ -211,7 +211,7 @@
   },
   {
     "id": "south-luangwa",
-    "guideUrl": "https://www.zambiatourism.com/destinations/national-parks/south-luangwa-national-park/",
+    "guideUrl": "https://ason-de-kurasu.com/zambia-southluangwanationalpark-20170406",
     "name": "サウスルアングワ国立公園",
     "english": "South Luangwa National Park",
     "countries": ["ザンビア"],
@@ -222,7 +222,7 @@
   },
   {
     "id": "sabi-sand",
-    "guideUrl": "https://sabisand.co.za/",
+    "guideUrl": "https://travel.south-africa.jp/spot/mpumalanga10/",
     "name": "サビサンド自然保護区",
     "english": "Sabi Sand Nature Reserve",
     "countries": ["南アフリカ"],
@@ -255,7 +255,7 @@
   },
   {
     "id": "boulders-beach",
-    "guideUrl": "https://en.wikipedia.org/wiki/Boulders_Beach",
+    "guideUrl": "https://tabizine.jp/2019/01/26/230733/",
     "name": "ボルダーズビーチ",
     "english": "Boulders Beach / Cape Town",
     "countries": ["南アフリカ"],
