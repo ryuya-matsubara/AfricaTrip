@@ -1,0 +1,243 @@
+[
+  {
+    "id": "masai-mara",
+    "name": "マサイマラ国立保護区",
+    "english": "Maasai Mara National Reserve",
+    "countries": ["ケニア"],
+    "coordinates": [-1.406, 35.024],
+    "categories": ["safari"],
+    "description": "ライオンやチーターを探すサファリの定番。時期によってはヌーの大群と、マラ川の川渡りを観察できます。",
+    "highlights": ["ライオン", "チーター", "ヌーの大移動"]
+  },
+  {
+    "id": "mara-north",
+    "name": "マラ・ノース保全区",
+    "english": "Mara North Conservancy",
+    "countries": ["ケニア"],
+    "coordinates": [-1.207, 35.075],
+    "categories": ["safari"],
+    "description": "マサイマラの北にある地域共同体の保全区。ロッジに泊まりながらガイド付きのサファリを楽しめます。",
+    "highlights": ["ライオン", "ガイド付きサファリ"]
+  },
+  {
+    "id": "naboisho",
+    "name": "ナボイショ保全区",
+    "english": "Mara Naboisho Conservancy",
+    "countries": ["ケニア"],
+    "coordinates": [-1.355, 35.287],
+    "categories": ["safari"],
+    "description": "マサイマラの東にある保全区。ライオンなどを探すサファリや、徒歩でサバンナを巡る体験ができます。",
+    "highlights": ["ライオン", "ウォーキングサファリ"]
+  },
+  {
+    "id": "loisaba",
+    "name": "ロイサバ",
+    "english": "Loisaba Conservancy / Loisaba Star Beds",
+    "countries": ["ケニア"],
+    "coordinates": [0.600, 36.837],
+    "categories": ["experience", "safari"],
+    "description": "野生動物が暮らす保全区。スターベッドでは屋外のベッドで星空を眺めながら眠れます。",
+    "highlights": ["スターベッド", "星空", "サファリ"]
+  },
+  {
+    "id": "amboseli",
+    "name": "アンボセリ国立公園",
+    "english": "Amboseli National Park",
+    "countries": ["ケニア"],
+    "coordinates": [-2.653, 37.260],
+    "categories": ["safari", "scenery"],
+    "description": "ゾウの群れで知られるサファリスポット。晴れた日にはキリマンジャロを背景に観察できます。",
+    "highlights": ["ゾウ", "キリマンジャロの眺め"]
+  },
+  {
+    "id": "serengeti",
+    "name": "セレンゲティ国立公園",
+    "english": "Serengeti National Park",
+    "countries": ["タンザニア"],
+    "coordinates": [-2.458, 34.825],
+    "categories": ["safari", "experience"],
+    "description": "広大なサバンナでヌーやシマウマの大群を探せます。早朝の気球サファリでは、上空から草原を見渡し、着陸後に草原で朝食をとるツアーもあります。",
+    "highlights": ["ヌーの大移動", "気球サファリ", "ライオン", "チーター"],
+    "note": "肉食動物なら中央部のセロネラ。大移動は季節により北部の川渡り、西部の通過、南部・ンドゥトゥ周辺の出産期が見どころです。"
+  },
+  {
+    "id": "ngorongoro",
+    "name": "ンゴロンゴロ自然保護区",
+    "english": "Ngorongoro Conservation Area",
+    "countries": ["タンザニア"],
+    "coordinates": [-3.184, 35.565],
+    "categories": ["safari", "scenery"],
+    "description": "大きな火山のカルデラに野生動物が集まります。限られた時間でさまざまな動物を探したいときの候補です。",
+    "highlights": ["クロサイ", "ライオン", "火山のカルデラ"]
+  },
+  {
+    "id": "lake-natron",
+    "name": "ナトロン湖",
+    "english": "Lake Natron",
+    "countries": ["タンザニア"],
+    "coordinates": [-2.417, 36.000],
+    "categories": ["scenery", "safari"],
+    "description": "条件によって湖面が赤やピンクに見える塩湖。フラミンゴや大地溝帯の火山地形も見どころです。",
+    "highlights": ["フラミンゴ", "塩湖", "火山"]
+  },
+  {
+    "id": "kilimanjaro",
+    "name": "キリマンジャロ",
+    "english": "Mount Kilimanjaro",
+    "countries": ["タンザニア"],
+    "coordinates": [-3.067, 37.355],
+    "categories": ["scenery", "experience"],
+    "description": "標高5,895mのアフリカ最高峰。麓から山を眺めるほか、日数をかけて登頂を目指すツアーもあります。",
+    "highlights": ["山の景色", "登山"]
+  },
+  {
+    "id": "zanzibar",
+    "name": "ザンジバル島",
+    "english": "Zanzibar / Unguja",
+    "countries": ["タンザニア"],
+    "coordinates": [-6.135, 39.348],
+    "categories": ["scenery", "experience"],
+    "description": "インド洋のビーチと歴史あるストーンタウンを楽しめる島。海のアクティビティやスパイス農園の見学もできます。",
+    "highlights": ["シュノーケリング", "ダイビング", "ストーンタウン", "スパイス農園"]
+  },
+  {
+    "id": "bwindi",
+    "name": "ブウィンディ原生国立公園",
+    "english": "Bwindi Impenetrable National Park",
+    "countries": ["ウガンダ"],
+    "coordinates": [-1.029, 29.681],
+    "categories": ["safari", "experience"],
+    "description": "ガイドと森を歩き、野生のマウンテンゴリラを探します。体験には事前にトレッキングの許可証が必要です。",
+    "highlights": ["マウンテンゴリラ", "ゴリラトレッキング"]
+  },
+  {
+    "id": "chobe",
+    "name": "チョベ国立公園",
+    "english": "Chobe National Park",
+    "countries": ["ボツワナ"],
+    "coordinates": [-17.831, 24.998],
+    "categories": ["safari", "experience"],
+    "description": "チョベ川沿いに集まるゾウの群れで有名。ボートに乗ると水辺のゾウやカバを探せます。",
+    "highlights": ["ゾウ", "カバ", "ワニ", "ボートサファリ"]
+  },
+  {
+    "id": "okavango",
+    "name": "オカバンゴ・デルタ",
+    "english": "Okavango Delta",
+    "countries": ["ボツワナ"],
+    "coordinates": [-19.500, 23.000],
+    "categories": ["safari", "scenery", "experience"],
+    "description": "内陸に広がる大湿地。モコロと呼ばれる伝統的なカヌーに乗って、水路や野生動物を観察できます。",
+    "highlights": ["モコロ", "カヌー", "野鳥", "湿地"]
+  },
+  {
+    "id": "makgadikgadi",
+    "name": "マカディカディ塩湖",
+    "english": "Makgadikgadi Pans",
+    "countries": ["ボツワナ"],
+    "coordinates": [-20.750, 25.500],
+    "categories": ["experience", "scenery"],
+    "description": "乾季には白い塩原が地平線まで広がります。時期や場所により、四輪バギーやミーアキャット観察のツアーがあります。",
+    "highlights": ["四輪バギー", "ミーアキャット", "塩原の夕日"]
+  },
+  {
+    "id": "etosha",
+    "name": "エトーシャ国立公園",
+    "english": "Etosha National Park",
+    "countries": ["ナミビア"],
+    "coordinates": [-19.179, 15.918],
+    "categories": ["safari"],
+    "description": "乾季には水飲み場にゾウやサイなどが集まります。オカウクエジョでは、日没後にも水辺を観察できます。",
+    "highlights": ["サイ", "ゾウ", "水飲み場", "夜間観察"]
+  },
+  {
+    "id": "swakopmund",
+    "name": "スワコプムント",
+    "english": "Swakopmund",
+    "countries": ["ナミビア"],
+    "coordinates": [-22.679, 14.527],
+    "categories": ["experience"],
+    "description": "大西洋に面した街。近郊のナミブ砂漠では、ボードで砂丘を滑るサンドボーディングが体験できます。",
+    "highlights": ["サンドボーディング", "ナミブ砂漠"]
+  },
+  {
+    "id": "deadvlei",
+    "name": "デッドフレイ",
+    "english": "Deadvlei / Sossusvlei",
+    "countries": ["ナミビア"],
+    "coordinates": [-24.759, 15.292],
+    "categories": ["scenery"],
+    "description": "白い粘土の大地に黒い枯れ木が立ち、周囲をオレンジ色の砂丘が囲みます。ソススフレイ周辺を代表する景色です。",
+    "highlights": ["砂丘", "枯れ木", "ナミブ砂漠"]
+  },
+  {
+    "id": "sandwich-harbour",
+    "name": "サンドイッチハーバー",
+    "english": "Sandwich Harbour",
+    "countries": ["ナミビア"],
+    "coordinates": [-23.367, 14.483],
+    "categories": ["scenery", "experience"],
+    "description": "ナミブ砂漠の砂丘が大西洋に接する場所。四輪駆動車のツアーで砂丘と海岸を巡れます。",
+    "highlights": ["砂丘と海", "四輪駆動車", "ナミブ砂漠"]
+  },
+  {
+    "id": "victoria-falls",
+    "name": "ヴィクトリアの滝",
+    "english": "Victoria Falls / Mosi-oa-Tunya",
+    "countries": ["ザンビア", "ジンバブエ"],
+    "coordinates": [-17.924, 25.858],
+    "categories": ["scenery", "experience"],
+    "description": "ザンベジ川が両国の国境で落ちる大瀑布。水位が低い時期には、ザンビア側の滝の縁にあるデビルズプールを訪ねるツアーがあります。",
+    "highlights": ["デビルズプール", "ヘリコプター遊覧", "バンジージャンプ", "ラフティング"]
+  },
+  {
+    "id": "south-luangwa",
+    "name": "サウスルアングワ国立公園",
+    "english": "South Luangwa National Park",
+    "countries": ["ザンビア"],
+    "coordinates": [-13.105, 31.798],
+    "categories": ["safari", "experience"],
+    "description": "ルアングワ川沿いでヒョウなどを探せる公園。ガイドと歩いて動物の痕跡をたどるウォーキングサファリでも知られます。",
+    "highlights": ["ヒョウ", "ウォーキングサファリ"]
+  },
+  {
+    "id": "sabi-sand",
+    "name": "サビサンド自然保護区",
+    "english": "Sabi Sand Nature Reserve",
+    "countries": ["南アフリカ"],
+    "coordinates": [-24.824, 31.473],
+    "categories": ["safari"],
+    "description": "クルーガーに隣接する私営保護区。ガイド付きのサファリでヒョウを探したいときの有力候補です。",
+    "highlights": ["ヒョウ", "ビッグファイブ", "ガイド付きサファリ"]
+  },
+  {
+    "id": "kruger",
+    "name": "クルーガー国立公園",
+    "english": "Kruger National Park",
+    "countries": ["南アフリカ"],
+    "coordinates": [-23.989, 31.555],
+    "categories": ["safari"],
+    "description": "ゾウやライオンなど、多くの野生動物が暮らす国立公園。レンタカーで舗装路などの指定ルートを巡ることもできます。",
+    "highlights": ["ビッグファイブ", "ゾウ", "セルフドライブ"]
+  },
+  {
+    "id": "table-mountain",
+    "name": "テーブルマウンテン",
+    "english": "Table Mountain / Cape Town",
+    "countries": ["南アフリカ"],
+    "coordinates": [-33.962, 18.410],
+    "categories": ["scenery", "experience"],
+    "description": "ケープタウンの街と海を見渡せる、山頂が平らな岩山。徒歩やケーブルカーで上がれます。",
+    "highlights": ["ケープタウン", "ケーブルカー", "ハイキング"]
+  },
+  {
+    "id": "boulders-beach",
+    "name": "ボルダーズビーチ",
+    "english": "Boulders Beach / Cape Town",
+    "countries": ["南アフリカ"],
+    "coordinates": [-34.197, 18.452],
+    "categories": ["safari", "scenery"],
+    "description": "ケープ半島の岩場と砂浜にアフリカペンギンが暮らしています。遊歩道から群れを観察できます。",
+    "highlights": ["アフリカペンギン", "ビーチ", "ケープタウン"]
+  }
+]

@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+    <meta name="theme-color" content="#fbfaf6">
+    <meta name="description" content="アフリカのサファリ、絶景、非日常体験を地図から探す。">
+    <title>AfricaTrip</title>
+    <link rel="stylesheet" href="./vendor/leaflet.css">
+    <link rel="stylesheet" href="./styles.css">
+    <script src="./vendor/leaflet.js" defer></script>
+    <script src="./app.js" defer></script>
+  </head>
+  <body>
+    <div class="app">
+      <header class="app-header">
+        <h1><span class="brand-icon" aria-hidden="true">✦</span>AfricaTrip</h1>
+        <button type="button" id="favorites-filter" class="favorite-filter" aria-pressed="false">
+          <span class="heart" aria-hidden="true">♡</span> お気に入り
+        </button>
+      </header>
+
+      <main>
+        <div class="filters">
+          <form id="search-form" class="search" role="search">
+            <span class="search-icon" aria-hidden="true"></span>
+            <input id="search" type="search" enterkeyhint="search" autocomplete="off"
+              placeholder="地名・国・体験を検索" aria-label="地名・国・体験を検索">
+            <button id="clear-search" type="button" aria-label="検索をクリア" hidden>×</button>
+          </form>
+          <div class="categories" role="group" aria-label="スポットのカテゴリ">
+            <button type="button" class="category" data-category="all" aria-pressed="true">すべて</button>
+            <button type="button" class="category" data-category="safari" aria-pressed="false"><i></i>サファリ</button>
+            <button type="button" class="category" data-category="scenery" aria-pressed="false"><i></i>絶景</button>
+            <button type="button" class="category" data-category="experience" aria-pressed="false"><i></i>非日常体験</button>
+          </div>
+        </div>
+
+        <div class="explore">
+          <section id="map-panel" aria-label="地図">
+            <div id="map" aria-label="アフリカの観光地図"></div>
+            <div id="map-status" class="map-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="map-count">読み込み中…</span>
+            </div>
+            <div id="map-controls" class="map-controls" role="group" aria-label="地図の操作">
+              <button type="button" id="reset-map" class="map-control reset-map" aria-label="アフリカ全体を表示">
+                <span aria-hidden="true">⌖</span><small>全体</small>
+              </button>
+              <div class="zoom-controls">
+                <button type="button" class="map-control" id="zoom-in" aria-label="拡大">+</button>
+                <button type="button" class="map-control" id="zoom-out" aria-label="縮小">−</button>
+              </div>
+            </div>
+          </section>
+
+          <section id="list-panel" aria-labelledby="list-title" hidden>
+            <header class="list-heading">
+              <h2 id="list-title">スポット一覧</h2>
+              <p id="list-count"></p>
+            </header>
+            <ul id="spot-list"></ul>
+          </section>
+
+          <div id="empty-state" class="empty-state" hidden>
+            <p id="empty-text"></p>
+            <button type="button" id="reset-filters" hidden>すべて表示</button>
+          </div>
+        </div>
+      </main>
+
+      <nav class="view-tabs" aria-label="表示切り替え">
+        <button id="map-tab" type="button" aria-controls="map-panel" aria-pressed="true">
+          <span class="tab-icon map-icon" aria-hidden="true">⌖</span>地図
+        </button>
+        <button id="list-tab" type="button" aria-controls="list-panel" aria-pressed="false">
+          <span class="tab-icon list-icon" aria-hidden="true"></span>一覧
+        </button>
+      </nav>
+    </div>
+
+    <dialog id="spot-detail" aria-labelledby="detail-title">
+      <div class="detail-content">
+        <div class="detail-top">
+          <p id="detail-country"></p>
+          <button type="button" id="close-detail" class="close-detail" aria-label="詳細を閉じる" autofocus>×</button>
+        </div>
+        <h2 id="detail-title"></h2>
+        <div id="detail-categories" class="detail-categories"></div>
+        <p id="detail-description"></p>
+        <ul id="detail-highlights" class="detail-highlights" aria-label="見どころ"></ul>
+        <p id="detail-note" class="detail-note" hidden></p>
+        <div class="detail-actions">
+          <button type="button" id="favorite-spot" aria-pressed="false">
+            <span class="heart" aria-hidden="true">♡</span> <span id="favorite-label">お気に入りに追加</span>
+          </button>
+          <a id="external-map" target="_blank" rel="noopener noreferrer">周辺地図を開く <span aria-hidden="true">↗</span></a>
+        </div>
+      </div>
+    </dialog>
+    <div id="announcer" class="visually-hidden" role="status"></div>
+  </body>
+</html>
