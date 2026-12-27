@@ -277,6 +277,12 @@ function openDetail(spot, opener) {
     return badge;
   }));
   elements["spot-guide"].href = spot.guideUrl;
+
+  const villageGuide = elements["village-guide"];
+  villageGuide.hidden = !spot.villageGuideUrl;
+  if (spot.villageGuideUrl) villageGuide.href = spot.villageGuideUrl;
+  else villageGuide.removeAttribute("href");
+
   updateDetailFavorite();
   elements["spot-detail"].showModal();
   elements["spot-detail"].scrollTop = 0;
@@ -358,7 +364,7 @@ async function getJson(path) {
 
 async function initialize() {
   const [spotData, basemap] = await Promise.allSettled([
-    getJson("./data/spots.json?v=3"),
+    getJson("./data/spots.json?v=4"),
     getJson("./data/africa.geojson"),
   ]);
   spotDataError = spotData.status === "rejected";

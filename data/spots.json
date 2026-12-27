@@ -2,13 +2,15 @@
   {
     "id": "masai-mara",
     "guideUrl": "https://magicalkenya.com/ja/experience/maasai-mara/",
+    "villageGuideUrl": "https://itta.me/article/12097/",
     "name": "マサイマラ国立保護区",
     "english": "Maasai Mara National Reserve",
     "countries": ["ケニア"],
     "coordinates": [-1.406, 35.024],
-    "categories": ["safari"],
+    "categories": ["safari", "experience"],
     "description": "ライオンやチーターを探すサファリの定番。時期によってはヌーの大群と、マラ川の川渡りを観察できます。",
-    "highlights": ["ライオン", "チーター", "ヌーの大移動"]
+    "highlights": ["ライオン", "チーター", "ヌーの大移動", "アドゥム（ジャンプの踊り）"],
+    "note": "周辺のマサイ村では、歓迎の踊り「アドゥム（Adumu）」で一緒にジャンプできる場合があります。村訪問の予約時に、踊りに参加できるか確認してください。"
   },
   {
     "id": "mara-north",
